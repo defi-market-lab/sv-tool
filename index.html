@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>DeFi Market Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" title="ホームへ"><span class="logo" id="logo" aria-hidden="true">DM</span><span class="tl"><b>DeFi Market Lab</b><small>DeFi市場・流動性分析</small></span></a>
+  <div class="updbox" title="最新の市場データの公開が自動更新で完了した日時（日本時間）"><span class="ul">最終更新</span><em id="updday" class="updday"></em></div>
+  <div id="upd" class="upd"></div>
+</header>
+<div class="shell">
+<nav id="nav" class="side" aria-label="メニュー">
+  <a href="#/range">レンジ幅別収支</a><a href="#/weekly">週間ランキング</a><a href="#/daily">日次手数料ランキング</a><a href="#/trends">市場トレンド</a><a href="#/sim">シミュレーション</a><a href="#/ai">AI社員のご意見</a><a href="#/about">各項目の説明・注意事項</a>
+</nav>
+<div class="col">
+<div id="banner"></div>
+<main id="app"><div class="card"><p>読み込み中…</p><noscript>このページの表示には JavaScript が必要です。</noscript></div></main>
+<footer class="foot">
+  <p>参考情報であり、投資助言・利益の保証ではありません。元本割れの可能性があります。各画面の見方・データの出典・権利関係・免責は<a href="#/about">各項目の説明・注意事項</a>をご覧ください。</p>
+</footer>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
